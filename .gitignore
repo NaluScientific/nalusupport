@@ -29,3 +29,5 @@ _asset_bundler_cache
 _site
 
 __pycache__/
+credentials.json
+.env
